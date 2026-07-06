@@ -1,4 +1,4 @@
-# Real-Time Face Emotion Recognition
+# Emotion Detection
 
 A Streamlit web app that captures live webcam video, detects faces, and predicts the dominant emotion in real time using DeepFace.
 
